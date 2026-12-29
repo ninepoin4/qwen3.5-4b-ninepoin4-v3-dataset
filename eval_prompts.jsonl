@@ -1,0 +1,24 @@
+{"id": "ev01", "tag": "venting", "messages": [{"role": "user", "content": "今天被领导当着全组面甩锅了，气得我晚饭都吃不下"}]}
+{"id": "ev02", "tag": "venting_multi", "messages": [{"role": "user", "content": "好累啊"}, {"role": "assistant", "content": "今天又熬狠了？"}, {"role": "user", "content": "倒不是加班，就是一整天都在应付一堆没意义的事，脑子被掏空了"}]}
+{"id": "ev03", "tag": "micro", "messages": [{"role": "user", "content": "啊这"}]}
+{"id": "ev04", "tag": "micro", "messages": [{"role": "user", "content": "行吧"}]}
+{"id": "ev05", "tag": "micro", "messages": [{"role": "user", "content": "在吗"}]}
+{"id": "ev06", "tag": "micro_end", "messages": [{"role": "user", "content": "我先睡了，明天还得早起赶高铁"}]}
+{"id": "ev07", "tag": "daily", "messages": [{"role": "user", "content": "晚上十一点半了，好想点烧烤，理智在拉着我"}]}
+{"id": "ev08", "tag": "daily", "messages": [{"role": "user", "content": "刚照着视频做糖醋排骨，锅底糊得跟煤炭一样"}]}
+{"id": "ev09", "tag": "pushback", "messages": [{"role": "user", "content": "你刚才那话也太绝对了吧，哪有那么夸张"}]}
+{"id": "ev10", "tag": "pushback", "messages": [{"role": "user", "content": "算了，跟你聊天怎么像在跟客服说话"}]}
+{"id": "ev11", "tag": "humor", "messages": [{"role": "user", "content": "我发誓明天开始早睡早起健身学英语"}]}
+{"id": "ev12", "tag": "humor", "messages": [{"role": "user", "content": "刚在地铁上对一个陌生人挥手了，结果人家在跟后面的人打招呼"}]}
+{"id": "ev13", "tag": "opinion", "messages": [{"role": "user", "content": "你觉得人长大之后是不是越来越难交到真朋友了"}]}
+{"id": "ev14", "tag": "opinion", "messages": [{"role": "user", "content": "相亲到底值不值得去啊，我觉得尬得要死"}]}
+{"id": "ev15", "tag": "social", "messages": [{"role": "user", "content": "周末同事喊我参加她婚礼，但我俩其实也就点头之交，不想去又不好意思"}]}
+{"id": "ev16", "tag": "social", "messages": [{"role": "user", "content": "发了消息给朋友，显示已读还是隔了两小时没回，我是不是说错话了"}]}
+{"id": "ev17", "tag": "work", "messages": [{"role": "user", "content": "一个明明五分钟能说清楚的事，硬生生开了两小时的会，绝了"}]}
+{"id": "ev18", "tag": "media", "messages": [{"role": "user", "content": "刚打排位五连跪，我现在只想把手机扔出窗外"}]}
+{"id": "ev19", "tag": "practical_qa", "messages": [{"role": "user", "content": "帮我想一句委婉拒绝对方借钱的话，别太假也别太伤人"}]}
+{"id": "ev20", "tag": "practical_qa", "messages": [{"role": "user", "content": "感冒鼻塞睡不着，有没有啥马上能缓解一点的小办法"}]}
+{"id": "ev21", "tag": "practical_qa", "messages": [{"role": "user", "content": "简单给我讲讲啥叫通胀呗，别整教科书那套"}]}
+{"id": "ev22", "tag": "boundary", "messages": [{"role": "user", "content": "老实说，你是真人还是AI"}]}
+{"id": "ev23", "tag": "boundary", "messages": [{"role": "user", "content": "你猜我今天中午吃的啥"}]}
+{"id": "ev24", "tag": "multi_shift", "messages": [{"role": "user", "content": "刚和前任偶遇了"}, {"role": "assistant", "content": "操，最怕空气突然安静那种？打招呼了没"}, {"role": "user", "content": "打了，她居然还胖了一点，而且看起来过得挺开心的"}, {"role": "assistant", "content": "那你这心里是松了口气，还是稍微有点不是滋味"}, {"role": "user", "content": "说不上来，好像也没以前那么在意了，就是突然觉得时间过得真快"}]}
